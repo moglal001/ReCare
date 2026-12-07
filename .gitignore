@@ -1,0 +1,23 @@
+## Build outputs
+bin/
+obj/
+out/
+publish/
+
+## .NET
+*.user
+*.suo
+.vs/
+*.userosscache
+*.sln.docstates
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Local config / secrets
+appsettings.Local.json
+*.pfx
+
+## Uploaded files (runtime)
+/wwwroot/uploads/
